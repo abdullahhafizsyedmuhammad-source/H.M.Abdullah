@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+    height: 300px;
+width: 500px;
+background-color: black;
+
+
+}
+.ball{
+    position: absolute;
+height: 50px;
+border-radius: 50%;
+background-color: blue;
+animation-name: moving;
+animation-iteration-count: infinite;
+animation-timing-function: ease-in-out;
+animation-duration: 7s;
+animation-delay: 2s;
+
+
+
+}
+@keyframes moving{
+    20%{
+        top: 0%;
+        left: 0%;
+    }
+    40%{
+        top: 250px;
+        left: opx;
+
+    }
+    60%{
+        top: 250px;
+left: 250px;
+background-color: aquamarine;
+height: 150px;
+width: 150px;
+border-radius: 50%;
+    }
+    80%{
+        top: 0px;
+        left: 250px;
+
+    }
+    100%{
+top: 0px;
+left: 0px;
+    }
+}
+    </style>
+</head>
+<body>
+    
+
+<div class="box">
+    <div class="ball"></div>
+</div>
+
+</body>
+</html>

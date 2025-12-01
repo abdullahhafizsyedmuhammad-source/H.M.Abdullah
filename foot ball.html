@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+             body {
+      margin: 0;
+      overflow: hidden;
+      background-image: url('https://static.vecteezy.com/system/resources/previews/005/961/252/non_2x/top-view-of-green-football-pitch-or-soccer-field-vector.jpg'); 
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+    }
+
+    .football {
+      position: absolute;
+      top: 70%;
+      left: -100px;
+      width: 100px;
+      height: 100px;
+      background-image: url('https://static.vecteezy.com/system/resources/thumbnails/027/314/399/small_2x/soccer-ball-football-balls-isolated-sports-fitness-and-game-symbol-icon-3d-render-illustration-png.png'); 
+      background-size: contain;
+      background-repeat: no-repeat;
+      animation: moving 5s linear infinite;
+    }
+
+    @keyframes moving {
+      0% {
+        left: -100px;
+        transform: rotate(0deg);
+      }
+      100% {
+        left: 110%;
+        transform: rotate(1080deg); 
+      }
+    }
+    </style>
+</head>
+<body>
+    <div class="football"></div>
+</body>
+</html>
